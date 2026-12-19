@@ -41,7 +41,330 @@ This package supports the following publications:
    as an example. Ecology and Evolution. \
    https://doi.org/10.1002/ece3.5543
 
-Some recent publications that cite this package (updated 2025-3-8):
+Some recent publications that cite this package (updated 2026-12-18):
+
+NOTE: This current list was generated using google scholar and not verified.
+
+163\. McWatters, RS; Wilkins, D; Hince, G; Price, GAV; Sfiligoj, B; Meyer, L; 
+Lagerewskij, G; Richardson, J; Williams, KL; Wise, L. One decade down under: 
+A 10-year study of hydrocarbon bioremediation at Casey Station, Antarctica. 
+
+162\. Blauwet, Megan J; Villarino, Sebastian H; Emmett, Bryan D; McDaniel, 
+Marshall D; Schulte, Lisa A; Miguez, Fernando E. Carbon loading regulates 
+soil organic matter dynamics after digestate applications. Geoderma, 472, 117952; 2026.
+
+161\. dos Santos, Caio L; Puntel, Laila A; Bullock, David S; Miguez, Fernando E. 
+Improving crop phenology detection through nonlinear modeling of satellite 
+vegetation indices. Agronomy Journal, 118(6), e70646; 2026.
+
+160\. Becheran, DE; Miguez, FH; Miguez, FE; Peper, A; Benedit, B. 
+Is mineral nutrient concentration of soybean, maize, and wheat grain 
+affected by cropping sequence and agronomic management?. 
+Agrosystems, Geosciences & Environment, 9(3), e70444; 2026.
+
+159\. Marcos, Fernando M; dos Santos, Caio L; Seraglio, Natan A; Licht, Mark A. 
+Seeding rate effects on soybean seed yield components and economic return. 
+Agronomy Journal, 118(5), e70534; 2026.
+
+158\. Pessotto, Mila V; McDaniel, Marshall D; Larson, Ally C; 
+Licht, Mark A. Robel Pole Method Can Estimate Cereal Rye Biomass 
+to Optimize Termination Timing. Crop, Forage & Turfgrass Management, 
+12(2), e70152; 2026.
+
+157\. Gambin, Brenda L; Hammer, Graeme L; Coulibaly, Issa; Cavanagh, Colin; 
+Huber, Isaiah L; Cooper, Mark; Archontoulis, Sotirios V. Improved temperature 
+and photoperiod response functions to better link genotype to phenotype prediction 
+for soybean phenology. Journal of Experimental Botany, erag552; 2026.
+
+156\. Rendón, Miguel A; Studer-Thiersch, Adelheid; Wenker, Christian; Amat, Juan A. 
+Estimating age of Greater Flamingo (Phoenicopterus roseus) chicks using sex-specific 
+growth curve models. Journal of Ornithology, 167(1), 299-303; 2026.
+
+155\. Nash, John C; Murdoch, Duncan; Miguez, Fernando; Bhattacharjee, Arkajyoti. Package ‘nlsr’. 2026.
+
+154\. Almeida, Tauana F; Canisares, Lucas; Pesini, Gustavo; Robinson, Emily;
+Poffenbarger, Hanna; Koehler-Cole, Katja; Basche, Andrea. Cover crop decomposition 
+and nitrogen release over three years of precipitation variability in the 
+Western Corn Belt. Nutrient Cycling in Agroecosystems, 132(3), 45; 2026.
+
+153\. Della Chiesa, Tomás; Archontoulis, Sotirios V; Northrup, Daniel; Abalos, Diego;
+Shahid, Muhammad Rizwan; Chen, Zengming; Venterea, Rodney T; Jin, Virginia L;
+Nafziger, Emerson D; Castellano, Michael J. Productivity and environmental outcomes 
+of integrated no‐till and maize residue harvest in the US Corn Belt. 
+Agronomy Journal, 118(6), e70597; 2026.
+
+152\. Roa, Gustavo A; Ruiz Diaz, Dorivar A. Assessing corn response to sulfur 
+fertilization in Kansas: Efficiency, optimum rate, and diagnostic tools. 
+Agronomy Journal, 118(2), e70337; 2026.
+
+151\. Nash, John C. An introduction to nlsr. 2026.
+
+150\. Mainguy, Julien; Millar, Russell B; Pya Arnqvist, Natalya; Bélanger, Martin;
+de Andrade Moral, Rafael. Modelling length‐at‐age relationships in fish: A simpler 
+and more flexible alternative to the ‘typical’von Bertalanffy and other common growth models.
+Journal of Fish Biology; 2026.
+
+149\. Hileman, Eric T; Kleitch, Matthew E; Lee, Yu Man; Ravesi, Michael J. 
+Long-Term Demographics Link Transmitter Removal to Declines in Prevalence 
+of Ophidiomyces and Clinical Signs of Ophidiomycosis in a Threatened 
+Pitviper Population. Ichthyology & Herpetology, 114(1), 90-102; 2026.
+
+148\. Chang, Yuru; Riley, Simon S; Liu, Xinwei; Ritenour, Mark A; Liu, Tie;
+Sarkhosh, Ali; Brecht, Jeffrey K; Sims, Charles A. The Use of Chitosan‐and 
+Coconut Oil‐Based Edible Coatings Enriched With Cinnamon Essential Oil 
+for Extending Fresh Peach Quality. Journal of Food Science, 91(6), e71166; 2026.
+
+147\. Bednarska, Anna; Pijanowska, Joanna; Pietrzak, Barbara. 
+Interclonal differences in incipient limiting level (ILL) in Daphnia magna. 
+Journal of Plankton Research, 48(3), fbag022; 2026.
+
+146\. Fernandez, Javier A; Gho, Carla; Smith, Daniel T; Hu, Pengcheng;
+Zheng, Bangyou; Chapman, Scott C. Sensor-based estimation of 
+evapotranspiration and water use efficiency in Australian wheat variety trials. 
+in silico Plants, 8(1), diag009; 2026.
+
+145\. Kalogeropoulos, Georgios. Changes in maize canopy traits and their vertical 
+distributions due to crop improvement and relative maturity. Iowa State University; 2026.
+
+144\. Kuehne, Christian; Brunner, Andreas; Hanssen, Kjersti Holt; Granhus, Aksel; 
+Moan, Maria Åsnes; Andreassen, Kjell; McLean, John Paul; Schei, Fride Høistad. 
+Combined effects of stand density and site quality on stand-level volume growth 
+and ingrowth in Norway spruce selection forests in Norway. Forestry: 
+An International Journal of Forest Research, 99(5), cpag097; 2026.
+
+143\. Farmer, Cristan; Klein-Tasman, Bonita P; Chun, Ashley; Giserman-Kiss, Ivy;
+Joseph, Lisa; Chlebowski, Colby; Kozel, Beth A; Thurm, Audrey E. In-depth profile 
+analysis and developmental trends in Wechsler performance among individuals with 
+Williams syndrome. Child Neuropsychology, 32(5), 693-712; 2026.
+
+142\. Salazar, Samantha Carroll; Henriquez Inoa, Shannon; George, Ashlee N; 
+Cardoso, Amanda; Yin, Rong; Suchoff, David H. Plant population effects on 
+fiber hemp growth and yield in Southeastern United States. 
+Agronomy Journal, 118(3), e70427; 2026.
+
+141\. Thapa, Sahil; du Toit, Lindsey J; Waters, Timothy D; Belo, Tessa; Schacht, Betsy; 
+LaHue, Gabriel T. Nitrogen application rates impact bacterial bulb rot in onions grown 
+under sprinkler irrigation. Crop Protection, 107883; 2026.
+
+140\. Glock, Ingo; Sodtke, Kerstin; Wieters, Benedict; Witt, Finn K; Lubjuhn, Janine;
+Scherber, Christoph. Insecticide‐level pest control provided by in‐field flower strips.
+Journal of Applied Ecology, 63(4), e70378; 2026.
+
+139\. Marcos, Fernando Mauri. Soybean production management and remote sensing performance
+for grain yield prediction. Iowa State University; 2026.
+
+138\. Danalatos, Gerasimos JN; Wright, Emily E; Reiman, Mark; Trifunovic, Slobodan;
+Olson, Brian; Castellano, Michael J; Archontoulis, Sotirios V. Modern maize hybrids 
+have improved tolerance to drought stress and increased yield potential. 
+Agronomy Journal, 118(1), e70294; 2026.
+
+137\. Ahlersmeyer, Andrew; Clark, Jason. Method comparisons for calculating optimal 
+potassium critical values. Soil Science Society of America Journal, 90(5), e70362; 2026.
+
+136\. Demarco, PA; van Oosterom, EJ; Kholová, J; Hammer, GL. A generic model for individual
+leaf size in maize, sorghum and pearl millet. Annals of Botany, 137(4), 920-930; 2026.
+
+135\. Bukowiecki, Josephine; Ullrich, Larissa; Komainda, Martin; Herrmann, Antje; 
+Möller, Kurt; Liebisch, Frank; Isselstein, Johannes; Kayser, Manfred; Grunert, Michael;
+Kage, Henning. A closer look at fertilizer legislations for silage maize across selected
+European countries: part II–overestimation of economically optimal nitrogen rates. 
+Nutrient Cycling in Agroecosystems, 133(2), 18; 2026.
+
+134\. Roa, Gustavo A; Spooner, Jacob L; Kerns, Aidan W; Hefley, Trevor J; Ruiz Diaz,
+Dorivar A. Bayesian inference for agronomic response models: Application to critical 
+soil test value estimation. Agricultural & Environmental Letters, 11(2), e70106; 2026.
+
+133\. Marčiš, Peter; Pajtík, Jozef; Konôpka, Bohdan; Lukac, Martin. Height-based 
+biomass models differ for naturally regenerated and planted young trees. 
+Forest Ecosystems, 15, 100406; 2026.
+
+132\. Ataide, Livia MS; Riley, Simon; Dutra, Jully; De Giosa, Marcello; 
+Canon, Maria A; Della Vechia, Jaqueline F; Tassi, Aline D; Villamarin, Paola;
+Crane, Jonathan H; Carrillo, Daniel. Spatiotemporal infestation patterns of 
+Aceria litchii Keifer (Acari: Eriophyidae) in a lychee orchard in South Florida. 
+Scientific Reports, 16(1), 9025; 2026.
+
+131\. Allen, Gabrielle; Manzoor, Adeel; Riley, Simon; Havelaar, Arie; Carr, Chad;
+Scheffler, Jason M. Comparison of unstressed and stress-adapted Salmonella enterica 
+and Escherichia coli O157: H7 inactivation dynamics during biltong production processes.
+Journal of Food Protection, 100977; 2026.
+
+130\. Lingga, Christopher; Wenner, Benjamin; Wolfe, Lynn; Chan, Anna; 
+Samaniego, Alexis; Hackmann, Timothy J. Mixed rumen bacteria grow with 
+similar efficiency on cellulose and glucose. Journal of Dairy Science, 
+109(3), 2458-2475; 2026.
+
+129\. Darlix, Amélie; Bady, Pierre; Deverdun, Jérémy; Bars, Emmanuelle Le; Coget, 
+Arthur; Meriadec, Justine; Carrière, Mathilde; Duffau, Hugues; Hegi, Monika E. 
+Distinct molecular profiles characterize the spontaneous growth rate of IDHmt 
+low-grade astrocytomas and oligodendrogliomas. Neuro-oncology, 28(4), 911-922; 2026.
+
+128\. Dearborn, Kenneth William. Temperature and host tree impacts on emerald 
+ash borer, Agrilus planipennis Fairmaire (Coleoptera: Buprestidae) life history 
+and development. University of Toronto (Canada); 2026.
+
+127\. Potter, Stephen W; Sawyer, John E; McDaniel, Marshall D. Labile Carbon 
+Additions Reduce Soil Nitrate but Can Increase Maize Fertilizer N Needs. 
+Agronomy, 16(9), 933; 2026.
+
+126\. Danalatos, Gerasimos JN. Water use efficiency in the US Corn Belt: 
+Genetics, environment, and management effects. Iowa State University; 2026.
+
+125\. Boughazi, Khadija. Potential of elevated CO 2 to alleviate negative effects of 
+suboptimal temperatures in subsequent developmental stages in maize. 
+Universitäts-und Landesbibliothek Bonn; 2026.
+
+124\. Longdoz, Bernard. Key role played by mesophyll conductance in limiting carbon. 
+Insights on Agricultural Modulators for Mitigating Water Stress in Cultivated Plants; 2026.
+
+123\. Marsh, Emily Christine. The Effect of Cover Crop Management Strategies on
+Nutrient Availability in No-Till Corn. University of Kentucky; 2026.
+
+122\. Boehm Jr, Jeffrey D; Palmer, Nathan; Cai, Xiwen; Miguez, Fernando. 
+Yield trends for genetic improvement of winter wheat (Triticum aestivum L.) grain 
+yield in the southern Great Plains of North America, 1959–2024. Crop Science, 65(6), 
+e70135; 2025.
+
+121\. Cleveringa, Alex M; Ransom, Curtis J; McDaniel, Marshall D; Moore, Kenneth J;
+Niemi, Jarad B; Miguez, Fernando E. Losing control: What happens when the control 
+treatment is excluded in nitrogen fertilizer rate trials?. Agronomy Journal, 117(6), 
+e70243; 2025.
+
+120\. Santos, Caio L dos; Miguez, Fernando E. A comparative study of yield monitor 
+data processing methods for on‐farm agronomic trials. Agronomy Journal, 117(5), e70168; 2025.
+
+119\. Villarino, Sebastián Horacio; Potter, SW; Hall, SJ; Blauwet, M; Miguez, FE; 
+McDaniel, MD. Carbon and nutrient release from anaerobic digestate solids 
+applied as a soil amendment. Soil Science Society of America Journal, 89(2), e70063; 2025.
+
+118\. Panelo, Juan S; Miguez, Fernando E; Schnable, Patrick S; 
+Salas‐Fernandez, Maria G. Crop growth model‐enabled genetic mapping of biomass 
+accumulation dynamics in photoperiod‐sensitive sorghum. The Plant Genome, 18(3), e70111; 2025.
+
+117\. Roa, Gustavo A; Ruiz Diaz, Dorivar A. Evaluation of tissue phosphorus concentrations 
+as diagnostic tool for phosphorus nutrition in corn. Soil Science Society of America Journal,
+89(2), e70031; 2025.
+
+116\. dos Santos, Caio L; Miguez, Fernando. MODELING SPATIO-TEMPORAL VARIABILITY OF 
+MAIZE YIELD IN ON-FARM PRECISION EXPERIMENTATION. Quantification and management of 
+spatio-temporal variability in agricultural systems, 76; 2025.
+
+115\. V Pessotto, M; Roberts, Trenton L; Dos Santos, C; Hoegenauer, Kyle A; Bertucci, M;
+Ross, WJ; Savin, M. Use of growing degree days to model the dynamics of 
+aboveground biomass and nitrogen accumulation of winter cover crops. 
+Agrosystems, Geosciences & Environment, 8(4), e70249; 2025.
+
+114\. Dutter, Cole R; Rieke, Elizabeth L; Pottebaum, Sydney; McDaniel, Marshall D. 
+Prairie strips improve many measures of soil health in nearly a decade. 
+Journal of Soil and Water Conservation, 80(4), 388-404; 2025.
+
+113\. Saenz, Ezequiel; Borrás, Lucas; Gerde, José A. Differential impact of storage 
+temperature and endosperm hardness on carotenoid retention in maize whole grain and flour. 
+Journal of Cereal Science, 104294; 2025.
+
+112\. Abe, Hayato; Kume, Tomonori; Katayama, Ayumi. Soil respiration and heterotrophic 
+respiration in a cool-temperate forest with sika deer-induced alteration of understory 
+vegetation. journal of agricultural meteorology, 81(3), 152-163; 2025.
+
+111\. Cleveringa, Alex M. Soil fertility trials on trial for" noise": Statistical 
+implications for soil fertility modeling. Iowa State University; 2025.
+
+110\. Abramov, AA; Prosvirnin, AV; Lakomkin, VL. DOX-Induced Myopathy and Diastolic 
+Stiffness of the Left Ventricular Myocardium of Rat Heart under Conditions of 
+Dobutamine Load. Bulletin of Experimental Biology and Medicine, 180(2), 186-191; 2025.
+
+109\. King, Kyle. Historical increases in maize grain yield accompanied indirect 
+changes to grain yield components and grain quality. Iowa State University; 2025.
+
+108\. Mainguy, Julien; Ouellet, Pascal; Bujold, Jean-Nicolas; Giacomazzo, Matteo; 
+Dallaire, Xavier; de Andrade Moral, Rafael; Power, Michael. Marine primary productivity
+and life-history trait variation in anadromous Nunavik Arctic charr. 
+Environmental Biology of Fishes, 108(9), 1325-1348; 2025.
+
+107\. Mainguy, Julien; Paradis, Yves; Moral, Rafael de Andrade. Limited demographic effects
+one decade after implementation of a harvest‐slot length limit for walleye (Sander vitreus) 
+in the St. Lawrence River, Québec, Canada. Fisheries Management and Ecology, 32(5), 388-400; 2025.
+
+106\. Pougnet, Trevor; Suchoff, David; Shih, Chia-Hung; Davis, Jeanine M; Liu, Wusheng;
+Ranney, Thomas; Chen, Hsuan. Characterization and Interploid Cross-compatibility 
+of Hexaploid Cannabis sativa L. and Production of Pentaploids. 
+HortScience, 60(12), 2442-2454; 2025.
+
+105\. Rincón Hidalgo, Margarita; Gamaza, MariAngeles; Zuniga, Majose; Ramos, Fernando;
+Tornero, Jorge. Decoding growth parameters of small pelagics: a critical examination
+of model effectiveness with a focus on the European anchovy. 
+Frontiers in Marine Science, 12, 1467442; 2025.
+
+104\. Hobiger, Jakob; Laa, Ursula; Vospernik, Sonja. Comparing traditional 
+methods and modern statistical techniques for tree height prediction. 
+Forests, 16(2), 271; 2025.
+
+103\. Castañeda-Garzón, Sandra Liliana; Garcés, Argenis Antonio Mora; 
+Yanes, Maribel Tarazona; Angarita, David Ricardo Hernández. Growth models 
+of Hevea brasiliensis genotypes in clonal fields of the Colombian Orinoquia. 
+Revista Facultad Nacional de Agronomía-Medellín, 78(2), 11057-11068; 2025.
+
+102\. Salazar, Samantha Joan Carroll. Fiber Hemp (Cannabis sativa L.) 
+Production in the Southeast: Discovering How Plant Population and Harvest 
+Timing Influence Bast Yields. North Carolina State University; 2025.
+
+101\. Cerasola, Vito Aurelio. Dynamic nitrogen fertigation with reflectance sensors: 
+exploration of statistical modeling approaches to optimize N fertilization in 
+processing tomato (Solanum lycopersicum L.). alma; 2025.
+
+100\. Françoys, Astrid; Hu, Junwei; Dewitte, Kevin; Boeckx, Pascal; Cornelis, Wim;
+De Neve, Stefaan; Sleutel, Steven. Assessing the Impact of Capillary Moisture 
+on Topsoil Carbon Mineralisation in Flemish Cropland Using a Physical Barrier. 
+European Journal of Soil Science, 76(1), e70062; 2025.
+
+99\. Blauwet, Megan. Carbon and nitrogen dynamics following solid anaerobic 
+digestate amendment to soils with contrasting soil organic carbon levels. 
+Iowa State University; 2025.
+
+98\. Thapa, Sahil. Combating Onion Bacterial Diseases Through Nitrogen and 
+Irrigation Management. Washington State University; 2025.
+
+97\. Barreto, Alvaro, et al. "Valorization of Low-Nitrogen, High-Organic-Load 
+Shrimp Aquaculture Wastewater by Dunaliella salina: Pollutant
+Removal and High-Value-Biomass Production." Microorganisms 13.7 (2025): 1484.
+
+96\. KADARI, PRANAY KUMAR. Topographic position affects corn yields and 
+productivity under varied nitrogen rates and application timings. 
+Diss. University of Missouri, 2025.
+
+95\. Prado, Paulo Arias. Evaluating the Effect of Row Spacing, Seeding Rate, 
+and Varietal Canopy on Soybean and Winter Wheat Growth and Yield Across 
+Planting Dates. Michigan State University, 2025.
+
+94\. Nash, John C. "Specifying and Using Fixed Parameters in Nonlinear Estimation." (2026).
+
+93\. Kuehne, C., Smith, A. & Granhus, A. Machine trail effects on 
+tree- and stand-level growth in uneven‑aged Norway spruce forests 
+following single-tree selection harvesting. Annals of Forest Science 83, 
+57 (2026). https://doi.org/10.1186/s13595-026-01375-1
+
+92\. Stanley, M.J.; Guttormson, A.; Peters, L.E.; Halldorson, T.; Tomy, G.; 
+Rodríguez Gil, J.L.; Cooney, B.; Grosshans, R.; Levin, D.B.; Palace, V.P. 
+Freshwater Phenanthrene Removal by Three Emergent Wetland Plants. 
+Water 2025, 17, 3327. https://doi.org/10.3390/w17223327
+
+91\. Buffering effects of groupwise European beech (Fagus sylvatica L.) admixtures
+on forest microclimate and Humipedon conditions: a spatial analysis along 
+beech‑spruce/pine transects. Journal of Forestry Research (2026) 37:169
+https://doi.org/10.1007/s11676-026-02112-0
+
+90\. Continuous Stem Water Potential Measurements of
+a Diffuse-Porous Tree Species Offer New Insights Into Tree
+Water Relations. Haberstroh et al. Ecohydrology. 2025.
+ https://doi.org/10.1002/eco.2761
+
+89\. F.T. Häfele, D.M. Wisniewska, K.K. Vesterholm, & L. Jakobsen, Echolocating bats 
+sacrifice binaural localization cues for target-focused hearing during high-speed 
+foraging, Proc. Natl. Acad. Sci. U.S.A. 123 (30) e2605701123,
+https://doi.org/10.1073/pnas.2605701123 (2026).
+
+88\. Ecological boundaries between crop fields & dry grasslands: 
+Small-scale patterns of plant diversity. Shopke 2025. 
 
 87\. Individual Growth of Sonoran Desert Tortoises (Gopherus morafkai) 
 in an Arizona Population: Implications for Conservation and Management.
